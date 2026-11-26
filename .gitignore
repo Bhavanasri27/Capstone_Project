@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+*.db
+build/
+.dart_tool/
+*.jks
+key.properties
+firebase*.json
+google-services.json
